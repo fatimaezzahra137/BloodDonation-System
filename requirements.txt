@@ -1,0 +1,36 @@
+# Connexion Oracle
+oracledb>=1.3.2
+
+# Manipulation et analyse de données
+pandas>=2.2.0
+numpy>=1.26.4
+
+# Visualisation
+matplotlib>=3.8.2
+seaborn>=0.13.2
+
+# Machine Learning
+scikit-learn>=1.4.0
+xgboost>=2.0.3
+
+# Sérialisation des modèles
+joblib>=1.3.2
+
+# Prévisions temporelles
+prophet>=1.1.5
+
+# Application Web
+streamlit>=1.31.0,<1.53
+
+# Gestion des dates et compatibilité
+python-dateutil>=2.8.2
+
+# Dépendances supplémentaires pour compatibilité
+protobuf>=4.25.0,<5.0.0
+packaging>=23.2,<24
+
+
+
+
+
+
